@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Khaled 👋
+# Hi, I'm Khaled 
 
 ### Software Developer | QA/CX Background | Full-Stack Web Apps
 
